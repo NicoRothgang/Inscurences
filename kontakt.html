@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt – Insula Versicherung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body data-page="kontakt">
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero-compact">
+    <div class="page-hero-shapes">
+      <div class="page-hero-shape page-hero-shape-1"></div>
+      <div class="page-hero-shape page-hero-shape-2"></div>
+    </div>
+    <div class="container page-hero-inner">
+      <div class="page-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Kontakt</span>
+      </div>
+      <h1 class="page-hero-title">Schreiben Sie <span>uns.</span></h1>
+      <p class="page-hero-sub">Wir melden uns innerhalb von 24 Stunden – persönlich und kompetent.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT CARDS -->
+  <section class="contact-cards-section">
+    <div class="container">
+      <div class="contact-cards-grid">
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.06 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92V16.92z"/></svg>
+          </div>
+          <h4>Telefonberatung</h4>
+          <p>Kostenlos, Mo–Fr 8–20 Uhr<br />Sa 9–15 Uhr</p>
+          <a href="tel:+498001234567" class="contact-card-link">+49 800 123 456 7</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h4>E-Mail</h4>
+          <p>Wir antworten innerhalb<br />von 24 Stunden</p>
+          <a href="mailto:beratung@insula-versicherung.de" class="contact-card-link">beratung@insula-versicherung.de</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <h4>Live-Chat</h4>
+          <p>Direktantwort in Echtzeit<br />Mo–Fr 8–18 Uhr</p>
+          <a href="#" class="contact-card-link">Chat starten →</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h4>Unser Büro</h4>
+          <p>Hauptstraße 45<br />10115 Berlin</p>
+          <a href="#map" class="contact-card-link">Route anzeigen →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTACT SECTION -->
+  <section class="kontakt-main-section">
+    <div class="container kontakt-main-inner">
+
+      <!-- LEFT: Form -->
+      <div class="kontakt-form-col">
+        <span class="section-label">Nachricht senden</span>
+        <h2 class="section-title">Wir freuen uns auf<br /><span>Ihre Anfrage.</span></h2>
+        <p style="color:var(--text-muted); margin-bottom:2rem; line-height:1.7;">Füllen Sie das Formular aus und einer unserer Berater meldet sich innerhalb von 24 Stunden persönlich bei Ihnen.</p>
+
+        <form class="kontakt-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Vorname *</label>
+              <input type="text" placeholder="Max" required />
+            </div>
+            <div class="form-group">
+              <label>Nachname *</label>
+              <input type="text" placeholder="Mustermann" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>E-Mail *</label>
+              <input type="email" placeholder="max@beispiel.de" required />
+            </div>
+            <div class="form-group">
+              <label>Telefon (optional)</label>
+              <input type="tel" placeholder="+49 123 456 789" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Ich interessiere mich für *</label>
+            <select required>
+              <option value="">Bitte auswählen …</option>
+              <option>Familienversicherung</option>
+              <option>Lebensversicherung</option>
+              <option>Krankenversicherung</option>
+              <option>Hausrat & Gebäude</option>
+              <option>Kfz-Versicherung</option>
+              <option>Unternehmensversicherung</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Bevorzugter Kontaktweg</label>
+            <div class="radio-group">
+              <label class="radio-label"><input type="radio" name="kontaktweg" value="email" checked /> E-Mail</label>
+              <label class="radio-label"><input type="radio" name="kontaktweg" value="telefon" /> Telefon</label>
+              <label class="radio-label"><input type="radio" name="kontaktweg" value="chat" /> Live-Chat</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Ihre Nachricht *</label>
+            <textarea rows="5" placeholder="Schildern Sie Ihr Anliegen – je mehr Details, desto präziser können wir Ihnen helfen." required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" required />
+              <span>Ich stimme der <a href="#">Datenschutzerklärung</a> zu und bin einverstanden, dass meine Daten zur Bearbeitung meiner Anfrage verarbeitet werden. *</span>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Nachricht senden</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: Info + Map Placeholder -->
+      <div class="kontakt-info-col">
+        <div class="kontakt-info-block">
+          <span class="section-label">Erreichbarkeit</span>
+          <h3>Wann sind wir<br />für Sie da?</h3>
+          <div class="opening-hours">
+            <div class="oh-row">
+              <span>Montag – Freitag</span>
+              <span class="oh-time">08:00 – 20:00 Uhr</span>
+            </div>
+            <div class="oh-row">
+              <span>Samstag</span>
+              <span class="oh-time">09:00 – 15:00 Uhr</span>
+            </div>
+            <div class="oh-row oh-closed">
+              <span>Sonntag & Feiertage</span>
+              <span class="oh-time">Geschlossen</span>
+            </div>
+          </div>
+          <div class="emergency-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <div>
+              <strong>Schadennotfall 24/7</strong>
+              <p>Bei akuten Schäden sind wir rund um die Uhr erreichbar: <a href="tel:+498001234568">+49 800 123 456 8</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kontakt-map-placeholder" id="map">
+          <div class="map-inner">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(34,197,94,0.5)" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>Insula Versicherung GmbH</strong>
+              <p>Hauptstraße 45, 10115 Berlin</p>
+              <a href="https://maps.google.com/?q=Hauptstraße+45+Berlin" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:0.75rem; font-size:0.85rem;">In Google Maps öffnen</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="kontakt-team-preview">
+          <h4>Ihr persönliches Beratungsteam</h4>
+          <div class="team-preview-row">
+            <div class="team-preview-item">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=64&h=64&fit=crop&crop=face" alt="Stefan Weber" />
+              <div>
+                <strong>Stefan Weber</strong>
+                <span>Familienversicherung</span>
+              </div>
+            </div>
+            <div class="team-preview-item">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b9b6b9d4?w=64&h=64&fit=crop&crop=face" alt="Maria Haas" />
+              <div>
+                <strong>Maria Haas</strong>
+                <span>Krankenversicherung</span>
+              </div>
+            </div>
+            <div class="team-preview-item">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=64&h=64&fit=crop&crop=face" alt="Franz Braun" />
+              <div>
+                <strong>Franz Braun</strong>
+                <span>Unternehmensschutz</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2>Lieber direkt ein Angebot?</h2>
+        <p>In unter 2 Minuten erhalten Sie ein unverbindliches Angebot – ganz ohne Telefonat.</p>
+      </div>
+      <a href="produkte.html" class="btn btn-white btn-lg">Produkte ansehen</a>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="page-animations.js"></script>
+</body>
+</html>

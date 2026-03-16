@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produkte – Insula Versicherung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body data-page="produkte">
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-shapes">
+      <div class="page-hero-shape page-hero-shape-1"></div>
+      <div class="page-hero-shape page-hero-shape-2"></div>
+    </div>
+    <div class="container page-hero-inner">
+      <div class="page-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Produkte</span>
+      </div>
+      <h1 class="page-hero-title">Unsere <span>Produkte</span></h1>
+      <p class="page-hero-sub">Klare Pakete, faire Preise – transparent und ohne versteckte Kosten.</p>
+    </div>
+  </section>
+
+  <!-- TOGGLE: Privat / Business -->
+  <section class="produkte-toggle-section">
+    <div class="container" style="text-align:center;">
+      <div class="toggle-pills" id="togglePills">
+        <button class="toggle-pill active" data-target="privat">Privatpersonen</button>
+        <button class="toggle-pill" data-target="business">Unternehmen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING: PRIVAT -->
+  <section class="pricing-section" id="privat">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Privatkunden</span>
+        <h2 class="section-title">Drei Pakete –<br /><span>eines davon passt perfekt.</span></h2>
+        <p class="section-sub">Alle Pakete sind monatlich kündbar. Keine Bindungsfristen, keine versteckten Gebühren.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Basis</span>
+            <div class="pricing-price">
+              <span class="price-amount">ab 19</span>
+              <span class="price-suffix">€/Monat</span>
+            </div>
+            <p class="pricing-desc">Der solide Einstieg in die Absicherung – ideal für Singles und Berufseinsteiger.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Privathaftpflichtversicherung</li>
+            <li class="feature-yes">Unfallversicherung (Basis)</li>
+            <li class="feature-yes">Hausratversicherung bis 30.000 €</li>
+            <li class="feature-yes">24/7 Telefonberatung</li>
+            <li class="feature-no">Rechtsschutzversicherung</li>
+            <li class="feature-no">Berufsunfähigkeitsschutz</li>
+            <li class="feature-no">Prioritäts-Schadenservice</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-outline btn-full">Jetzt anfragen</a>
+        </div>
+
+        <div class="pricing-card pricing-card-featured">
+          <div class="pricing-badge-popular">Beliebteste Wahl</div>
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Komfort</span>
+            <div class="pricing-price">
+              <span class="price-amount">ab 49</span>
+              <span class="price-suffix">€/Monat</span>
+            </div>
+            <p class="pricing-desc">Rundum-Schutz für Familien und alle, die mehr als das Nötigste absichern wollen.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Privathaftpflicht (Familie)</li>
+            <li class="feature-yes">Unfallversicherung (Erweitert)</li>
+            <li class="feature-yes">Hausratversicherung bis 80.000 €</li>
+            <li class="feature-yes">24/7 Telefonberatung</li>
+            <li class="feature-yes">Rechtsschutzversicherung</li>
+            <li class="feature-yes">Berufsunfähigkeitsschutz</li>
+            <li class="feature-no">Prioritäts-Schadenservice</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-primary btn-full">Jetzt anfragen</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Premium</span>
+            <div class="pricing-price">
+              <span class="price-amount">ab 89</span>
+              <span class="price-suffix">€/Monat</span>
+            </div>
+            <p class="pricing-desc">Die komplette Absicherung ohne Kompromisse – für maximale Sicherheit.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Privathaftpflicht (Familie, weltweit)</li>
+            <li class="feature-yes">Unfallversicherung (Premium)</li>
+            <li class="feature-yes">Hausratversicherung unbegrenzt</li>
+            <li class="feature-yes">24/7 persönlicher Berater</li>
+            <li class="feature-yes">Rechtsschutzversicherung</li>
+            <li class="feature-yes">Berufsunfähigkeitsschutz</li>
+            <li class="feature-yes">Prioritäts-Schadenservice (48h)</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-outline btn-full">Jetzt anfragen</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING: BUSINESS -->
+  <section class="pricing-section hidden" id="business">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Geschäftskunden</span>
+        <h2 class="section-title">Business-Pakete –<br /><span>für jeden Unternehmenstyp.</span></h2>
+        <p class="section-sub">Skalierbar, flexibel und auf die Anforderungen moderner Unternehmen ausgerichtet.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Start</span>
+            <div class="pricing-price">
+              <span class="price-amount">ab 79</span>
+              <span class="price-suffix">€/Monat</span>
+            </div>
+            <p class="pricing-desc">Ideal für Freelancer, Solo-Selbstständige und kleine Start-ups bis 5 Mitarbeiter.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Betriebshaftpflicht (bis 1 Mio. €)</li>
+            <li class="feature-yes">Berufshaftpflicht</li>
+            <li class="feature-yes">Inhaltsversicherung</li>
+            <li class="feature-yes">Basis-Rechtsschutz</li>
+            <li class="feature-no">Cyber-Versicherung</li>
+            <li class="feature-no">D&O-Versicherung</li>
+            <li class="feature-no">Betriebsunterbrechungsschutz</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-outline btn-full">Jetzt anfragen</a>
+        </div>
+
+        <div class="pricing-card pricing-card-featured">
+          <div class="pricing-badge-popular">Empfohlen</div>
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Professional</span>
+            <div class="pricing-price">
+              <span class="price-amount">ab 199</span>
+              <span class="price-suffix">€/Monat</span>
+            </div>
+            <p class="pricing-desc">Der Komplettschutz für KMUs mit bis zu 50 Mitarbeitern – skalierbar bei Wachstum.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Betriebshaftpflicht (bis 5 Mio. €)</li>
+            <li class="feature-yes">Berufshaftpflicht (erweitert)</li>
+            <li class="feature-yes">Inhaltsversicherung & Inventar</li>
+            <li class="feature-yes">Unternehmens-Rechtsschutz</li>
+            <li class="feature-yes">Cyber-Versicherung</li>
+            <li class="feature-yes">D&O-Versicherung</li>
+            <li class="feature-no">Betriebsunterbrechungsschutz</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-primary btn-full">Jetzt anfragen</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier">Enterprise</span>
+            <div class="pricing-price">
+              <span class="price-amount">Auf Anfrage</span>
+              <span class="price-suffix"></span>
+            </div>
+            <p class="pricing-desc">Individuelle Lösung für große Unternehmen, Konzerne und besondere Risikolagen.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="feature-yes">Betriebshaftpflicht (unbegrenzt)</li>
+            <li class="feature-yes">Alle Haftpflichtsparten</li>
+            <li class="feature-yes">Vollständige Sachversicherung</li>
+            <li class="feature-yes">Premium-Rechtsschutz weltweit</li>
+            <li class="feature-yes">Cyber & IT-Versicherung</li>
+            <li class="feature-yes">D&O + Management-Haftpflicht</li>
+            <li class="feature-yes">Betriebsunterbrechungsschutz</li>
+          </ul>
+          <a href="kontakt.html" class="btn btn-outline btn-full">Kontakt aufnehmen</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section class="comparison-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Vergleich</span>
+        <h2 class="section-title">Was ist in jedem Paket<br /><span>enthalten?</span></h2>
+      </div>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Leistung</th>
+              <th>Basis</th>
+              <th class="col-featured">Komfort</th>
+              <th>Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Privathaftpflicht</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+            <tr><td>Hausratversicherung</td><td>bis 30k €</td><td class="col-featured">bis 80k €</td><td>Unbegrenzt</td></tr>
+            <tr><td>Unfallversicherung</td><td>Basis</td><td class="col-featured">Erweitert</td><td>Premium</td></tr>
+            <tr><td>Rechtsschutz</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+            <tr><td>Berufsunfähigkeit</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+            <tr><td>Telefonberatung</td><td>24/7</td><td class="col-featured">24/7</td><td>Persönlich 24/7</td></tr>
+            <tr><td>Schadenservice</td><td>Standard</td><td class="col-featured">Standard</td><td>48h Priorität</td></tr>
+            <tr class="comparison-cta-row">
+              <td></td>
+              <td><a href="kontakt.html" class="btn btn-outline">Anfragen</a></td>
+              <td class="col-featured"><a href="kontakt.html" class="btn btn-primary">Anfragen</a></td>
+              <td><a href="kontakt.html" class="btn btn-outline">Anfragen</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container faq-inner">
+      <div class="faq-header">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Häufige Fragen zu<br /><span>unseren Produkten.</span></h2>
+        <p>Sie haben weitere Fragen? Unser Team hilft Ihnen gerne weiter.</p>
+        <a href="kontakt.html" class="btn btn-primary" style="margin-top:1.5rem;">Kontakt aufnehmen</a>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">Kann ich das Paket jederzeit wechseln?</button>
+          <div class="faq-answer"><p>Ja, ein Paketwechsel ist jederzeit möglich – nach oben sofort, nach unten zum Ende des Versicherungsmonats.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Gibt es eine Mindestlaufzeit?</button>
+          <div class="faq-answer"><p>Nein. Alle unsere Privatpakete sind monatlich kündbar. Einige Spezialprodukte (z.B. Kfz) folgen gesetzlichen Mindestlaufzeiten von 12 Monaten.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Wann beginnt der Versicherungsschutz?</button>
+          <div class="faq-answer"><p>Der Schutz beginnt unmittelbar nach Antragseingang und Bestätigung per E-Mail – meist innerhalb von wenigen Stunden.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kann ich einzelne Bausteine hinzubuchen?</button>
+          <div class="faq-answer"><p>Ja. Jedes Paket lässt sich mit optionalen Zusatzmodulen erweitern, zum Beispiel mit Cyber-Schutz, Glasversicherung oder Auslandskrankenversicherung.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Wie melde ich einen Schaden?</button>
+          <div class="faq-answer"><p>Schäden können 24/7 über unser Online-Portal, per App oder telefonisch gemeldet werden. Die Bearbeitung beginnt sofort.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2>Noch unsicher welches Paket passt?</h2>
+        <p>Unsere Berater helfen Ihnen in einem kostenlosen Gespräch die richtige Wahl zu treffen.</p>
+      </div>
+      <a href="kontakt.html" class="btn btn-white btn-lg">Kostenlos beraten lassen</a>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="page-animations.js"></script>
+</body>
+</html>
