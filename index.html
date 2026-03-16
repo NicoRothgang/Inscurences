@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insula – Versicherung die schützt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════ -->
+  <header class="nav-wrapper" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L3 7.5V14c0 6.075 4.667 11.75 11 13 6.333-1.25 11-6.925 11-13V7.5L14 2Z" fill="url(#logoGrad)"/>
+            <path d="M9 13.5l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="3" y1="2" x2="25" y2="27" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22C55E"/>
+                <stop offset="1" stop-color="#16A34A"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Insula</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Leistungen</a>
+        <a href="#">Produkte</a>
+        <a href="#">Blog</a>
+        <a href="#">Kontakt</a>
+        <button class="btn-search" aria-label="Suchen">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </nav>
+      <a href="#kontakt" class="btn btn-primary nav-cta">Angebot anfragen</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-shapes">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+      <div class="hero-shape hero-shape-3"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Deutschlands vertrauenswürdigste Versicherung
+        </span>
+        <h1 class="hero-title">Insula schützt das,<br /><span class="hero-title-accent">was Ihnen wichtig ist.</span></h1>
+        <p class="hero-subtitle">Maßgeschneiderte Versicherungslösungen für Familien, Unternehmen und Einzelpersonen – transparent, fair und immer an Ihrer Seite.</p>
+        <div class="hero-actions">
+          <a href="#kontakt" class="btn btn-primary btn-lg">Jetzt Angebot erhalten</a>
+          <button class="btn-play" aria-label="Video abspielen">
+            <span class="btn-play-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+            </span>
+            <span class="btn-play-text">Wie wir arbeiten</span>
+          </button>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="" />
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b9b6b9d4?w=40&h=40&fit=crop&crop=face" alt="" />
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="" />
+          </div>
+          <p class="trust-text"><strong>12.400+</strong> Kunden vertrauen uns bereits</p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=680&h=780&fit=crop&crop=center" alt="Familie sicher geschützt" class="hero-img" />
+          <div class="hero-img-badge hero-img-badge-1">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#22C55E"/></svg>
+            <div>
+              <strong>99,4%</strong>
+              <span>Schadenquote</span>
+            </div>
+          </div>
+          <div class="hero-img-badge hero-img-badge-2">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22C55E"/><path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <strong>24/7</strong>
+              <span>Erreichbar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FEATURE CARDS / SERVICES
+  ══════════════════════════════════════════════ -->
+  <section class="services-section">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">Unsere Leistungen</p>
+        <h2 class="section-title">Vergleichen Sie Angebote ganz einfach –<br /><span>der smarte Weg zur richtigen Versicherung.</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3>Kostenloses Angebot</h3>
+          <p>Erhalten Sie in wenigen Minuten ein maßgeschneidertes Angebot – unverbindlich und kostenlos.</p>
+          <a href="#" class="card-link">Mehr erfahren →</a>
+        </div>
+        <div class="service-card service-card-featured">
+          <div class="service-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Expertencommunity</h3>
+          <p>Nutzen Sie unser Netzwerk aus 300+ Versicherungsexperten für persönliche Beratung.</p>
+          <a href="#" class="card-link">Mehr erfahren →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          </div>
+          <h3>Hohe Erfolgsquote</h3>
+          <p>97,2% aller Schadenfälle werden schnell und unkompliziert zu Ihrer vollen Zufriedenheit reguliert.</p>
+          <a href="#" class="card-link">Mehr erfahren →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Sofortschutz</h3>
+          <p>Ihr Versicherungsschutz greift bereits ab dem Tag der Antragstellung – ohne Wartezeit.</p>
+          <a href="#" class="card-link">Mehr erfahren →</a>
+        </div>
+      </div>
+      <!-- Highlight Banner Row -->
+      <div class="highlight-banners">
+        <div class="highlight-card highlight-card-green">
+          <div class="highlight-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+          </div>
+          <div>
+            <h4>Rundum-Schutz für zu Hause</h4>
+            <p>Hausrat, Haftpflicht und Gebäude in einem smarten Paket – individuell anpassbar.</p>
+          </div>
+          <a href="#" class="btn btn-white-sm">Jetzt entdecken</a>
+        </div>
+        <div class="highlight-card highlight-card-dark">
+          <div class="highlight-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div>
+            <h4>Gesundheit & Leben absichern</h4>
+            <p>Vorsorgelösungen, die mit Ihrem Leben wachsen – für Sie und Ihre Familie.</p>
+          </div>
+          <a href="#" class="btn btn-outline-sm">Mehr erfahren</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       COVERAGE SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="coverage-section">
+    <div class="container coverage-inner">
+      <div class="coverage-text">
+        <span class="section-label">Unsere Abdeckung</span>
+        <h2 class="section-title">Wir decken alle<br />relevanten<br />Versicherungsbereiche ab.</h2>
+        <p class="coverage-desc">Von der privaten Hausratversicherung bis zur komplexen Unternehmenspolice – Insula bietet vollständige Absicherung aus einer Hand. Unsere Experten finden die richtige Lösung für jede Lebenssituation.</p>
+        <div class="coverage-stats">
+          <div class="coverage-stat">
+            <span class="stat-label">Hausratversicherung</span>
+            <div class="progress-bar"><div class="progress-fill" style="width:92%"></div></div>
+            <span class="stat-pct">92%</span>
+          </div>
+          <div class="coverage-stat">
+            <span class="stat-label">Lebensversicherung</span>
+            <div class="progress-bar"><div class="progress-fill" style="width:87%"></div></div>
+            <span class="stat-pct">87%</span>
+          </div>
+          <div class="coverage-stat">
+            <span class="stat-label">Unternehmensschutz</span>
+            <div class="progress-bar"><div class="progress-fill" style="width:78%"></div></div>
+            <span class="stat-pct">78%</span>
+          </div>
+        </div>
+        <div class="coverage-actions">
+          <a href="#kontakt" class="btn btn-primary">Jetzt Beratung starten</a>
+          <span class="coverage-trust">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            24h+ Erfahrung im Markt
+          </span>
+        </div>
+      </div>
+      <div class="coverage-visual">
+        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=580&h=620&fit=crop&crop=center" alt="Familie bei Beratungsgespräch" />
+        <div class="coverage-badge">
+          <strong>284+</strong>
+          <span>Auszeichnungen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       DARK BENEFIT SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="benefit-section">
+    <div class="benefit-deco benefit-deco-1"></div>
+    <div class="benefit-deco benefit-deco-2"></div>
+    <div class="benefit-deco benefit-deco-3"></div>
+    <div class="container benefit-inner">
+      <div class="benefit-visual">
+        <div class="benefit-img-wrap">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=540&h=640&fit=crop&crop=center" alt="Familie mit Kind" />
+        </div>
+      </div>
+      <div class="benefit-content">
+        <span class="section-label light">Warum Insula wählen?</span>
+        <h2 class="section-title light">Wenige Gründe, die für uns sprechen.</h2>
+        <p class="benefit-desc">Wir verbinden digitale Einfachheit mit menschlicher Beratung – damit Sie immer die beste Entscheidung für sich und Ihre Familie treffen können.</p>
+        <div class="benefit-tiles">
+          <div class="benefit-tile">
+            <div class="benefit-tile-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4>Rundum versichert</h4>
+              <p>Vollständige Abdeckung aller Lebensbereiche aus einer Hand.</p>
+            </div>
+          </div>
+          <div class="benefit-tile">
+            <div class="benefit-tile-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.06 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92V16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Kostenlose Beratung</h4>
+              <p>Persönliche Experten beraten Sie telefonisch, digital oder vor Ort.</p>
+            </div>
+          </div>
+          <div class="benefit-tile">
+            <div class="benefit-tile-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Schnelle Schadenabwicklung</h4>
+              <p>Ø 48h bis zur vollständigen Regulierung Ihres Schadensfalls.</p>
+            </div>
+          </div>
+          <div class="benefit-tile">
+            <div class="benefit-tile-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <h4>Top-Kundenzufriedenheit</h4>
+              <p>4,9 / 5 Sterne – bewertet von über 12.400 echten Kunden.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       STATS / TRUST SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="stats-section">
+    <div class="container stats-inner">
+      <div class="stats-content">
+        <span class="section-label">Unsere Zahlen</span>
+        <h2 class="section-title">Vergleichen Sie Angebote –<br />der smarte Weg.</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number">426k+</span>
+            <span class="stat-desc">Versicherte Kunden</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">1.425+</span>
+            <span class="stat-desc">Partneragenturen</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">750+</span>
+            <span class="stat-desc">Versicherungsprodukte</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">884k+</span>
+            <span class="stat-desc">Regulierte Schäden</span>
+          </div>
+        </div>
+        <div class="stats-features">
+          <div class="stats-feature">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Sofortiger Versicherungsschutz ab Antragstellung</span>
+          </div>
+          <div class="stats-feature">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Flexibel kündbar – keine versteckten Bindungsklauseln</span>
+          </div>
+          <div class="stats-feature">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Zertifiziert nach ISO 27001 & BaFin-reguliert</span>
+          </div>
+        </div>
+        <a href="#kontakt" class="btn btn-primary">Angebot anfordern</a>
+      </div>
+      <div class="stats-visual">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=560&h=620&fit=crop&crop=center" alt="Professionelle Beratung" />
+        <div class="stats-visual-badge">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#22C55E"/></svg>
+          <div>
+            <strong>ISO zertifiziert</strong>
+            <span>Höchste Sicherheitsstandards</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       TEAM SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="team-section">
+    <div class="team-deco team-deco-1"></div>
+    <div class="team-deco team-deco-2"></div>
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label light">Unser Team</span>
+        <h2 class="section-title light">Menschen vertrauen unseren Experten<br />für ihre Versicherungen.</h2>
+        <p class="section-sub light">Unser Team aus erfahrenen Versicherungsfachleuten steht Ihnen mit Rat und Tat zur Seite.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Stefan Weber</h4>
+          <span>Gründer & CEO</span>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b9b6b9d4?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Maria Haas</h4>
+          <span>Beratung & Design</span>
+        </div>
+        <div class="team-card team-card-center">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Harald Eisler</h4>
+          <span>Direktor</span>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Koral Winter</h4>
+          <span>Team Lead</span>
+        </div>
+      </div>
+      <div class="team-grid team-grid-bottom">
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Franz Braun</h4>
+          <span>Schadenregulierung</span>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&h=200&fit=crop&crop=face" alt="Team Mitglied" />
+          </div>
+          <h4>Niral Ratz</h4>
+          <span>Kundenservice</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       CONTACT / CTA SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="contact-section" id="kontakt">
+    <div class="contact-curve-top"></div>
+    <div class="container contact-inner">
+      <div class="contact-content">
+        <span class="section-label">Kontakt aufnehmen</span>
+        <h2 class="section-title">Erhalten Sie noch heute<br />Ihr persönliches Angebot.</h2>
+        <p class="contact-sub">Unsere Experten melden sich innerhalb von 24 Stunden bei Ihnen und erarbeiten gemeinsam mit Ihnen die optimale Versicherungslösung.</p>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.06 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92V16.92z"/></svg>
+            <span>+49 800 123 456 7</span>
+          </div>
+          <div class="contact-info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>beratung@insula-versicherung.de</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Vorname</label>
+              <input type="text" placeholder="Max" />
+            </div>
+            <div class="form-group">
+              <label>Nachname</label>
+              <input type="text" placeholder="Mustermann" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>E-Mail Adresse</label>
+            <input type="email" placeholder="max@beispiel.de" />
+          </div>
+          <div class="form-group">
+            <label>Versicherungsart</label>
+            <select>
+              <option value="">Bitte wählen …</option>
+              <option>Familienversicherung</option>
+              <option>Lebensversicherung</option>
+              <option>Krankenversicherung</option>
+              <option>Hausratversicherung</option>
+              <option>Unternehmensversicherung</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Nachricht (optional)</label>
+            <textarea rows="3" placeholder="Wie können wir Ihnen helfen?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Angebot anfordern</button>
+          <p class="form-privacy">Durch das Absenden stimmen Sie unserer <a href="#">Datenschutzerklärung</a> zu. Keine Weitergabe an Dritte.</p>
+        </form>
+      </div>
+    </div>
+    <div class="contact-deco">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,100 C300,180 900,20 1200,100 L1200,200 L0,200 Z" fill="rgba(34,197,94,0.06)"/></svg>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       BLOG / INSIGHTS
+  ══════════════════════════════════════════════ -->
+  <section class="blog-section">
+    <div class="container">
+      <div class="section-header between">
+        <div>
+          <span class="section-label">Aktuelles & Ratgeber</span>
+          <h2 class="section-title">Was Sie über<br />Versicherung wissen sollten.</h2>
+        </div>
+        <a href="#" class="btn btn-outline">Alle Artikel ansehen</a>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560472355-536de3962603?w=600&h=380&fit=crop" alt="Familienversicherung" />
+            <span class="blog-tag">Familie</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">12. März 2026</span>
+            <h3>Die 5 wichtigsten Versicherungen für junge Familien</h3>
+            <p>Welche Absicherungen Familien wirklich brauchen – und welche Kosten Sie sich sparen können.</p>
+            <a href="#" class="blog-read-more">Weiterlesen →</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=380&fit=crop" alt="Berufsunfähigkeit" />
+            <span class="blog-tag">Vorsorge</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">5. März 2026</span>
+            <h3>Berufsunfähigkeit: Warum früh vorsorgen so wichtig ist</h3>
+            <p>Jeder vierte Arbeitnehmer wird berufsunfähig – die richtige Absicherung schützt Ihre Existenz.</p>
+            <a href="#" class="blog-read-more">Weiterlesen →</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=380&fit=crop" alt="Unternehmensversicherung" />
+            <span class="blog-tag">Business</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">28. Feb 2026</span>
+            <h3>Unternehmensschutz 2026: Was Gründer wissen müssen</h3>
+            <p>Von Betriebshaftpflicht bis Cyber-Versicherung: der komplette Überblick für Start-ups und KMUs.</p>
+            <a href="#" class="blog-read-more">Weiterlesen →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-white">
+          <span class="logo-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 2L3 7.5V14c0 6.075 4.667 11.75 11 13 6.333-1.25 11-6.925 11-13V7.5L14 2Z" fill="url(#logoGrad2)"/>
+              <path d="M9 13.5l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="logoGrad2" x1="3" y1="2" x2="25" y2="27" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#22C55E"/>
+                  <stop offset="1" stop-color="#16A34A"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span>Insula</span>
+        </a>
+        <p>Ihr verlässlicher Partner für alle Versicherungsfragen. Seit über 20 Jahren schützen wir das, was Ihnen wichtig ist.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Unsere Leistungen</h5>
+        <ul>
+          <li><a href="#">Familienversicherung</a></li>
+          <li><a href="#">Lebensversicherung</a></li>
+          <li><a href="#">Krankenversicherung</a></li>
+          <li><a href="#">Hausratversicherung</a></li>
+          <li><a href="#">Kfz-Versicherung</a></li>
+          <li><a href="#">Unternehmensschutz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Kurzlinks</h5>
+        <ul>
+          <li><a href="#">Über uns</a></li>
+          <li><a href="#">Karriere</a></li>
+          <li><a href="#">Presse</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Partnerwerden</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Unser Büro</h5>
+        <address>
+          Hauptstraße 45<br />
+          10115 Berlin<br />
+          Deutschland
+        </address>
+        <a href="tel:+498001234567" class="footer-phone">+49 800 123 456 7</a>
+        <a href="mailto:info@insula-versicherung.de" class="footer-email">info@insula-versicherung.de</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Insula Versicherung GmbH. Alle Rechte vorbehalten.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Datenschutz</a>
+          <a href="#">Impressum</a>
+          <a href="#">AGB</a>
+          <a href="#">Cookie-Einstellungen</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
